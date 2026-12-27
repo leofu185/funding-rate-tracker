@@ -1,117 +1,21 @@
 {
+  "BARD": {
+    "min_interval": 4,
+    "min_rate": -0.0532,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.0172,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0532,
+      "interval": 4
+    }
+  },
   "SAPIEN": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "KAT": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "VANA": {
-    "min_interval": 4,
-    "min_rate": -0.0399,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": -0.0399,
-      "interval": 4
-    }
-  },
-  "AXIS": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "INIT": {
-    "min_interval": 1,
-    "min_rate": -0.5419,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.027,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": -0.5419,
-      "interval": 1
-    }
-  },
-  "MEME": {
-    "min_interval": 4,
-    "min_rate": -0.051,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": -0.034,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": -0.051,
-      "interval": 4
-    }
-  },
-  "WET": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "MEW": {
     "min_interval": 4,
     "min_rate": 0.0,
     "BN": {
@@ -129,49 +33,17 @@
   },
   "BERA": {
     "min_interval": 4,
-    "min_rate": -0.0127,
+    "min_rate": -0.0392,
     "BN": {
       "rate": 0.0,
       "interval": 8
     },
     "Bitget": {
-      "rate": 0.005,
+      "rate": -0.0126,
       "interval": 8
     },
     "OKX": {
-      "rate": -0.0127,
-      "interval": 4
-    }
-  },
-  "EGLD": {
-    "min_interval": 4,
-    "min_rate": -0.022,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": -0.022,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "SLX": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
+      "rate": -0.0392,
       "interval": 4
     }
   },
@@ -183,7 +55,7 @@
       "interval": 8
     },
     "Bitget": {
-      "rate": 0.005,
+      "rate": 0.0054,
       "interval": 8
     },
     "OKX": {
@@ -191,143 +63,31 @@
       "interval": 4
     }
   },
-  "CP": {
+  "BLUR": {
     "min_interval": 4,
-    "min_rate": 0.0,
+    "min_rate": -0.0084,
     "BN": {
       "rate": 0.0,
       "interval": 8
     },
     "Bitget": {
-      "rate": 0.005,
+      "rate": -0.0084,
       "interval": 8
     },
     "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "PARTI": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "MOODENG": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.0047,
-      "interval": 4
-    }
-  },
-  "BIGTIME": {
-    "min_interval": 1,
-    "min_rate": -0.2921,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": -0.2819,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": -0.2921,
-      "interval": 1
-    }
-  },
-  "BABY": {
-    "min_interval": 4,
-    "min_rate": -0.0211,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": -0.0211,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": -0.0113,
-      "interval": 4
-    }
-  },
-  "ORDER": {
-    "min_interval": 4,
-    "min_rate": -0.0226,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": -0.0176,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": -0.0226,
-      "interval": 4
-    }
-  },
-  "LAYER": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "UMA": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.0003,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
+      "rate": -0.0007,
       "interval": 4
     }
   },
   "THE": {
     "min_interval": 8,
-    "min_rate": -1.2195,
+    "min_rate": -1.2256,
     "BN": {
       "rate": 0.0,
       "interval": 8
     },
     "Bitget": {
-      "rate": -1.2195,
+      "rate": -1.2256,
       "interval": 8
     },
     "OKX": {
@@ -335,25 +95,25 @@
       "interval": 8
     }
   },
-  "MOVE": {
+  "MEME": {
     "min_interval": 4,
-    "min_rate": -0.1605,
+    "min_rate": -0.0488,
     "BN": {
       "rate": 0.0,
       "interval": 8
     },
     "Bitget": {
-      "rate": -0.1206,
+      "rate": -0.0488,
       "interval": 8
     },
     "OKX": {
-      "rate": -0.1605,
+      "rate": -0.0426,
       "interval": 4
     }
   },
   "STABLE": {
     "min_interval": 4,
-    "min_rate": -0.0071,
+    "min_rate": -0.0158,
     "BN": {
       "rate": 0.0,
       "interval": 8
@@ -363,43 +123,43 @@
       "interval": 8
     },
     "OKX": {
-      "rate": -0.0071,
+      "rate": -0.0158,
       "interval": 4
     }
   },
-  "WAL": {
-    "min_interval": 4,
-    "min_rate": -0.0038,
+  "ID": {
+    "min_interval": 8,
+    "min_rate": -0.2919,
     "BN": {
       "rate": 0.0,
       "interval": 8
     },
     "Bitget": {
-      "rate": -0.0038,
+      "rate": -0.2919,
       "interval": 8
     },
     "OKX": {
-      "rate": -0.0037,
-      "interval": 4
+      "rate": 0.0,
+      "interval": 8
     }
   },
-  "NOT": {
+  "DOS": {
     "min_interval": 4,
-    "min_rate": -0.0161,
+    "min_rate": -0.0237,
     "BN": {
       "rate": 0.0,
       "interval": 8
     },
     "Bitget": {
-      "rate": 0.0012,
+      "rate": 0.005,
       "interval": 8
     },
     "OKX": {
-      "rate": -0.0161,
+      "rate": -0.0237,
       "interval": 4
     }
   },
-  "QTUM": {
+  "RSR": {
     "min_interval": 4,
     "min_rate": 0.0,
     "BN": {
@@ -415,23 +175,103 @@
       "interval": 4
     }
   },
-  "SAHARA": {
-    "min_interval": 2,
-    "min_rate": -0.5105,
+  "AXIS": {
+    "min_interval": 4,
+    "min_rate": 0.0,
     "BN": {
       "rate": 0.0,
       "interval": 8
     },
     "Bitget": {
-      "rate": -0.5105,
+      "rate": 0.005,
       "interval": 8
     },
     "OKX": {
-      "rate": -0.25,
-      "interval": 2
+      "rate": 0.0009,
+      "interval": 4
     }
   },
-  "DOOD": {
+  "MEW": {
+    "min_interval": 4,
+    "min_rate": 0.0,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": 0.005,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": 0.0004,
+      "interval": 4
+    }
+  },
+  "INIT": {
+    "min_interval": 1,
+    "min_rate": -0.4259,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": 0.1176,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.4259,
+      "interval": 1
+    }
+  },
+  "SAND": {
+    "min_interval": 4,
+    "min_rate": -0.0141,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.0141,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0109,
+      "interval": 4
+    }
+  },
+  "QTUM": {
+    "min_interval": 4,
+    "min_rate": -0.0161,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": 0.01,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0161,
+      "interval": 4
+    }
+  },
+  "ME": {
+    "min_interval": 4,
+    "min_rate": -0.1234,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.1234,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0752,
+      "interval": 4
+    }
+  },
+  "ZETA": {
     "min_interval": 4,
     "min_rate": 0.0,
     "BN": {
@@ -447,7 +287,55 @@
       "interval": 4
     }
   },
-  "YB": {
+  "MOVE": {
+    "min_interval": 4,
+    "min_rate": -0.1835,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.1235,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.1835,
+      "interval": 4
+    }
+  },
+  "UMA": {
+    "min_interval": 4,
+    "min_rate": -0.0034,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.0034,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": 0.0029,
+      "interval": 4
+    }
+  },
+  "LAYER": {
+    "min_interval": 4,
+    "min_rate": -0.0604,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": 0.005,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0604,
+      "interval": 4
+    }
+  },
+  "ENSO": {
     "min_interval": 4,
     "min_rate": 0.0,
     "BN": {
@@ -475,109 +363,45 @@
       "interval": 8
     },
     "OKX": {
-      "rate": 0.005,
+      "rate": 0.0041,
       "interval": 4
-    }
-  },
-  "ZETA": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "LA": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "ZKP": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "BTW": {
-    "min_interval": 2,
-    "min_rate": -0.0117,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": -0.0002,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": -0.0117,
-      "interval": 2
     }
   },
   "O": {
     "min_interval": 4,
-    "min_rate": -0.0422,
+    "min_rate": -0.1081,
     "BN": {
       "rate": 0.0,
       "interval": 8
     },
     "Bitget": {
-      "rate": -0.0105,
+      "rate": -0.0233,
       "interval": 8
     },
     "OKX": {
-      "rate": -0.0422,
+      "rate": -0.1081,
       "interval": 4
     }
   },
-  "IOST": {
+  "BABY": {
     "min_interval": 4,
-    "min_rate": 0.0,
+    "min_rate": -0.0312,
     "BN": {
       "rate": 0.0,
       "interval": 8
     },
     "Bitget": {
-      "rate": 0.005,
+      "rate": -0.031,
       "interval": 8
     },
     "OKX": {
-      "rate": 0.005,
+      "rate": -0.0312,
       "interval": 4
     }
   },
   "ANIME": {
     "min_interval": 4,
-    "min_rate": -0.0274,
+    "min_rate": -0.013,
     "BN": {
       "rate": 0.0,
       "interval": 8
@@ -587,7 +411,135 @@
       "interval": 8
     },
     "OKX": {
-      "rate": -0.0274,
+      "rate": -0.013,
+      "interval": 4
+    }
+  },
+  "PARTI": {
+    "min_interval": 4,
+    "min_rate": 0.0,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": 0.005,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": 0.005,
+      "interval": 4
+    }
+  },
+  "CP": {
+    "min_interval": 4,
+    "min_rate": -0.0168,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.0134,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0168,
+      "interval": 4
+    }
+  },
+  "SAHARA": {
+    "min_interval": 2,
+    "min_rate": -0.7531,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.7531,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.4363,
+      "interval": 2
+    }
+  },
+  "AZTEC": {
+    "min_interval": 4,
+    "min_rate": -0.0416,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": 0.002,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0416,
+      "interval": 4
+    }
+  },
+  "EGLD": {
+    "min_interval": 4,
+    "min_rate": -0.0182,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.0182,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0003,
+      "interval": 4
+    }
+  },
+  "VANA": {
+    "min_interval": 4,
+    "min_rate": -0.032,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": 0.005,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.032,
+      "interval": 4
+    }
+  },
+  "YB": {
+    "min_interval": 4,
+    "min_rate": -0.0418,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": 0.005,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0418,
+      "interval": 4
+    }
+  },
+  "SLX": {
+    "min_interval": 4,
+    "min_rate": -0.0113,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.0095,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0113,
       "interval": 4
     }
   },
@@ -599,23 +551,7 @@
       "interval": 8
     },
     "Bitget": {
-      "rate": 0.04,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.0352,
-      "interval": 4
-    }
-  },
-  "RSR": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.01,
+      "rate": 0.0086,
       "interval": 8
     },
     "OKX": {
@@ -623,7 +559,7 @@
       "interval": 4
     }
   },
-  "SAND": {
+  "IRYS": {
     "min_interval": 4,
     "min_rate": 0.0,
     "BN": {
@@ -631,7 +567,7 @@
       "interval": 8
     },
     "Bitget": {
-      "rate": 0.01,
+      "rate": 0.0239,
       "interval": 8
     },
     "OKX": {
@@ -639,7 +575,39 @@
       "interval": 4
     }
   },
-  "BLUR": {
+  "WET": {
+    "min_interval": 4,
+    "min_rate": -0.0194,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.0051,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0194,
+      "interval": 4
+    }
+  },
+  "BIGTIME": {
+    "min_interval": 1,
+    "min_rate": -0.3461,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.3461,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.3392,
+      "interval": 1
+    }
+  },
+  "LA": {
     "min_interval": 4,
     "min_rate": 0.0,
     "BN": {
@@ -647,7 +615,167 @@
       "interval": 8
     },
     "Bitget": {
-      "rate": 0.0015,
+      "rate": 0.0031,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": 0.005,
+      "interval": 4
+    }
+  },
+  "DOOD": {
+    "min_interval": 4,
+    "min_rate": -0.0038,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": 0.005,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0038,
+      "interval": 4
+    }
+  },
+  "KAT": {
+    "min_interval": 4,
+    "min_rate": -0.0316,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.0108,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0316,
+      "interval": 4
+    }
+  },
+  "IOST": {
+    "min_interval": 4,
+    "min_rate": -0.0137,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": 0.005,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0137,
+      "interval": 4
+    }
+  },
+  "NOT": {
+    "min_interval": 4,
+    "min_rate": -0.0221,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.0208,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0221,
+      "interval": 4
+    }
+  },
+  "MOODENG": {
+    "min_interval": 4,
+    "min_rate": -0.0338,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": 0.003,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0338,
+      "interval": 4
+    }
+  },
+  "ORDER": {
+    "min_interval": 4,
+    "min_rate": -0.0366,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.0366,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0086,
+      "interval": 4
+    }
+  },
+  "WAL": {
+    "min_interval": 4,
+    "min_rate": -0.0074,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.0074,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0012,
+      "interval": 4
+    }
+  },
+  "WCT": {
+    "min_interval": 4,
+    "min_rate": -0.0115,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": 0.005,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0115,
+      "interval": 4
+    }
+  },
+  "BTW": {
+    "min_interval": 2,
+    "min_rate": -0.0623,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": -0.0077,
+      "interval": 8
+    },
+    "OKX": {
+      "rate": -0.0623,
+      "interval": 2
+    }
+  },
+  "ZKP": {
+    "min_interval": 4,
+    "min_rate": 0.0,
+    "BN": {
+      "rate": 0.0,
+      "interval": 8
+    },
+    "Bitget": {
+      "rate": 0.005,
       "interval": 8
     },
     "OKX": {
@@ -668,134 +796,6 @@
     },
     "OKX": {
       "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "ID": {
-    "min_interval": 8,
-    "min_rate": -0.3341,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": -0.3341,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.0,
-      "interval": 8
-    }
-  },
-  "IRYS": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.0118,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "BARD": {
-    "min_interval": 4,
-    "min_rate": -0.0799,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": -0.0162,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": -0.0799,
-      "interval": 4
-    }
-  },
-  "AZTEC": {
-    "min_interval": 4,
-    "min_rate": -0.0015,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": -0.0015,
-      "interval": 4
-    }
-  },
-  "ENSO": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "DOS": {
-    "min_interval": 4,
-    "min_rate": 0.0,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": 0.005,
-      "interval": 4
-    }
-  },
-  "ME": {
-    "min_interval": 4,
-    "min_rate": -0.0574,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": -0.0574,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": -0.0283,
-      "interval": 4
-    }
-  },
-  "WCT": {
-    "min_interval": 4,
-    "min_rate": -0.0011,
-    "BN": {
-      "rate": 0.0,
-      "interval": 8
-    },
-    "Bitget": {
-      "rate": 0.005,
-      "interval": 8
-    },
-    "OKX": {
-      "rate": -0.0011,
       "interval": 4
     }
   }
